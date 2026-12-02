@@ -106,8 +106,6 @@ florida-watershed-flood-analysis/
 
 The final analysis compares the spatial distribution of FEMA flood hazard classifications across two Florida watersheds.
 
-![FEMA Flood Zone Comparison](figures/fema_flood_zone_comparison.png)
-
 ### Key Findings
 
 - Watershed B contained approximately 18.89 km² more AE flood-zone area than Watershed A.
