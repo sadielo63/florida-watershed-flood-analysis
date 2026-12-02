@@ -33,6 +33,49 @@ The analysis followed a series of geoprocessing and spatial summarization steps:
 5. **Comparative Analysis:** Calculated the proportional distribution of flood-zone classifications within each watershed.
 6. **Visualization:** Prepared maps and summary outputs to communicate spatial patterns.
 
+## Python & ArcPy Implementation
+
+The analysis was automated using Python and the ArcPy site package, with the script developed in PyScripter.
+
+The workflow uses ArcGIS geoprocessing tools and data access cursors to process FEMA flood hazard polygons, calculate geodesic areas, summarize flood-zone distributions, and generate a comparative output table.
+
+### Script: `flood_zone_comparison.py`
+
+The script performs the following operations:
+
+- Calculates the total area of each watershed in square kilometers.
+- Clips FEMA flood hazard polygons to individual watershed boundaries.
+- Calculates geodesic area for each clipped flood-zone polygon.
+- Summarizes flood-zone areas by FEMA classification (`FLD_ZONE`).
+- Calculates the percentage of each watershed occupied by each flood zone.
+- Generates a comparison table containing area, percentage, and difference calculations between the two watersheds.
+
+### Input Parameters
+
+| Parameter | Description |
+|---|---|
+| 0 | Output workspace geodatabase |
+| 1 | Watershed A feature layer |
+| 2 | Watershed B feature layer |
+| 3 | FEMA flood hazard zone feature layer |
+
+### Output
+
+The primary output is a geodatabase table named `floodZoneComparison`, containing:
+
+- FEMA flood-zone classification
+- Area within Watershed A and Watershed B (km²)
+- Difference in flood-zone area (km²)
+- Percentage of each watershed occupied by each flood zone
+- Difference in percentage between watersheds
+
+### Software & Libraries
+
+- Python
+- ArcPy
+- ArcGIS Pro
+- PyScripter
+- 
 ## Technical Skills
 
 - ArcGIS Pro
